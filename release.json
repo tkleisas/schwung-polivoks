@@ -1,0 +1,7 @@
+{
+  "version": "0.1.0",
+  "download_url": "https://github.com/tkleisas/schwung-polivoks/releases/download/v0.1.0/polivoks-1982-module.tar.gz",
+  "name": "Polivoks 1982",
+  "description": "Circuit-informed duophonic Polivoks with optional 2/4/8/16-voice poly mode.",
+  "repo_url": "https://github.com/tkleisas/schwung-polivoks"
+}

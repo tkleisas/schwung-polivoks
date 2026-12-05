@@ -45,11 +45,17 @@ a page. The preset browser exposes the eight factory programs; the host's
 
 ## Install
 
-### Schwung Manager
+### Download
+
+Install `polivoks-1982-module.tar.gz` from the
+[latest release](https://github.com/tkleisas/schwung-polivoks/releases/latest)
+through the Schwung Manager or the desktop installer. The manager unpacks it
+into `modules/sound_generators/polivoks-1982`.
+
+### Build and install
 
 Build the module tarball, then install `dist/polivoks-1982-module.tar.gz`
-through the Schwung Manager. The manager unpacks it into
-`modules/sound_generators/polivoks-1982`.
+through the Schwung Manager.
 
 ### SSH
 
@@ -64,7 +70,9 @@ the Shadow UI) after deploying.
 
 ## Build
 
-The build uses Docker with Ubuntu 22.04, matching the Move's glibc 2.35:
+The build uses Docker with Ubuntu 22.04, matching the Move's glibc 2.35.
+You need Docker on the build machine; the repository has no other host
+dependencies:
 
 ```bash
 ./scripts/build.sh
