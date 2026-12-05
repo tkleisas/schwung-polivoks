@@ -1,0 +1,19 @@
+{
+  "id": "polivoks-1982",
+  "name": "Polivoks 1982",
+  "abbrev": "PLV",
+  "version": "0.1.0",
+  "description": "Circuit-informed duophonic Polivoks with optional 2/4/8/16-voice poly mode.",
+  "author": "bokontep",
+  "license": "MIT",
+  "dsp": "dsp.so",
+  "api_version": 2,
+  "capabilities": {
+    "audio_out": true,
+    "audio_in": false,
+    "midi_in": true,
+    "midi_out": false,
+    "chainable": true,
+    "component_type": "sound_generator"
+  }
+}

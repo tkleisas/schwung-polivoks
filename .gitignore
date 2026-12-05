@@ -1,0 +1,5 @@
+build-native/
+build-aarch64/
+dist/
+*.o
+*.so
